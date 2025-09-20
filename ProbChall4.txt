@@ -1,0 +1,22 @@
+Enter your first exam score:
+90
+Enter your second exam score:
+95
+Enter your third exam score:
+86
+With an average of 90.3,
+Your grade is A.Enter your first exam score:
+89
+Enter your second exam score:
+70
+Enter your third exam score:
+80
+With an average of 79.7,
+Your grade is C.Enter your first exam score:
+76
+Enter your second exam score:
+50
+Enter your third exam score:
+52
+With an average of 59.3,
+Your grade is F.
